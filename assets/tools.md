@@ -5,6 +5,8 @@
 Here you can find links to a bunch of useful tools for Bug Bounty Hunting.
 
 ## Table of Contents
+
+- [CISA KEV and NVD CVE Vulnerability MCP](https://www.mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) - Free MCP server for querying CISA Known Exploited Vulnerabilities and NVD CVE records without API keys.
 1. [Proxy & Network Sniffer](#Proxy-&-Network-Sniffer)
 2. [Burp Extensions](#Burp-Extensions)
 3. [Recon, OSINT & Discovery](#Recon,-OSINT-&-Discovery)
